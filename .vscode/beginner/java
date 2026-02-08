@@ -1,0 +1,23 @@
+package com.codewithharry;
+
+public class main{
+
+    public static void main (String[] args) {
+        //write your code here
+        System.out.println("Hello World");
+    }
+}
+
+/* how to declare variable:-
+ * syntax -<datatype> <variable name> = <value>;
+ */
+ //  string name = "harry";
+//  System.out.println(name);
+#include<studio.h>
+
+ int main(){
+    // i am main writting  this just  for fun 
+    printf("hello world");
+    // Return 0 is returning to the OS
+    return 0;
+

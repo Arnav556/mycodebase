@@ -1,0 +1,2 @@
+teachers = {"Rajeev":"Math","APA":674,"APS":"Chem"}
+print(teachers ["APA"])
